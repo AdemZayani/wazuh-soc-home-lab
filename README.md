@@ -321,6 +321,7 @@ wazuh-soc-home-lab/
 ├── README.md
 │
 ├── docs/
+│   └── detection-validation.md
 |
 ├── rules/
 │   ├── windows/
